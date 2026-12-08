@@ -15,14 +15,11 @@ require_once('connexion.php');
         <div class="container-fluid">
             <div class="row">                                 
                 <div class="col-md-8">
-                    <p>La Bibliothèque de Moulinsart est fermée au public jusqu'à nouvel ordre. Mais il vous est possible de réserver et retirer vos livres via notre service Biblio Drive !</p>
-                    <nav class="navbar navbar-expand-md bg-primary">                        
-                        <form class="form-inline" action="UC1.php" method="get">
-                            <input type="text" name="auteur"  placeholder="Rechercher dans le catalogue (saisie du nom de l'auteur)">
-                            <button type="submit" class="btn btn-primary">Valider</button>
-                        </form>
-                        <a class="btn btn-light" href="UC5.php">Panier</a>
-                    </nav>
+                    
+                    <?php
+                    require_once('NavBar.php');
+                    ?>
+
                     <br>
                     <div id="carouselExampleIndicators" class="carousel carousel-dark slide mx-auto" style="max-width: 450px;" data-bs-ride="carousel">
                     <div class="carousel-indicators">
@@ -61,27 +58,10 @@ require_once('connexion.php');
                 </div>
                 </div>
 
-  
-
-                <div class="col-md-4" > 
-                    <img class="img-fluid" src="Data/image/biblio.jpg" alt="Image d'une bibliothèque">
-                    <div style="border: 2px solid #222; padding: 12px; border-radius: 6px;">                 
-                        <div style="text-align: center;">                              
-                            <form method="post" action="">
-                            <p> Se connecter </p>                                               
-                            <label for="mel">Identifiant</label><br>
-                            <input type="email" id="mel" name="mel"><br>
-
-                            <label for="motdepasse">Mot de passe</label><br>
-                            <input type="password" id="motdepasse" name="motdepasse"><br>
-
-                            <button type="submit" class="btn" name="btnSeConnecter">Connexion</button>
-                            </form>
-                        </div> 
-                    </div>
-                </div>
-                
-                
+                <?php
+                require_once('Authentification.php');
+                ?>
+                                             
             </div>
         </div>
         
