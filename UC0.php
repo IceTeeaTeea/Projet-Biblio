@@ -1,5 +1,6 @@
 <?php
 require_once('connexion.php');
+session_start();
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -19,7 +20,8 @@ require_once('connexion.php');
                     <?php
                     require_once('NavBar.php');
                     ?>
-
+                    <br>
+                    <p style="font-size: 24px; font-weight: bold; color: green; text-align: center;">Dernières acquisitions</p>
                     <br>
                     <div id="carouselExampleIndicators" class="carousel carousel-dark slide mx-auto" style="max-width: 450px;" data-bs-ride="carousel">
                     <div class="carousel-indicators">
@@ -58,6 +60,8 @@ require_once('connexion.php');
                 </div>
                 </div>
 
+                
+                
                 <?php
                 require_once('Authentification.php');
                 ?>
