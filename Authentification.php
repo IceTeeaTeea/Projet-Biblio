@@ -22,7 +22,7 @@ if (isset($_POST['btnSeConnecter'])) {
 }
 ?>
 <div class="col-md-4" > 
-    <img class="img-fluid" src="Data/image/biblio.jpg" alt="Image d'une bibliothèque">
+    
     <?php if (isset($_SESSION["mel"])) { ?> 
     
     <div style="border: 2px solid #222; padding: 12px; border-radius: 6px;">                 
